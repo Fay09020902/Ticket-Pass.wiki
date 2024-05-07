@@ -413,17 +413,19 @@ Creates and returns a new event.
   * Body:
 
     ```json
-    {
-      "address": "123 Disney Lane",
-      "city": "San Francisco",
-      "state": "California",
-      "country": "United States of America",
-      "lat": 37.7645358,
-      "lng": -122.4730327,
-      "name": "App Academy",
-      "description": "Place where web developers are created",
-      "price": 123
-    }
+   {
+      "name": "Summer Music Festival",
+      "artist": "John Doe Band",
+      "type": "Concert",
+      "address": "123 Main St",
+      "city": "New York",
+      "time": "18:00",
+      "date": "2024-08-15",
+      "price": 25.99,
+      "country": "USA",
+      "img_url": "https://example.com/image.jpg",
+      "ticketavailability": true
+  }
     ```
 
 * Successful Response
