@@ -335,9 +335,9 @@ Returns all the spots owned (created) by the current user.
     }
     ```
 
-### Get details of a Spot from an id
+### Get details of a Event from an id
 
-Returns the details of a spot specified by its id.
+Returns the details of a event specified by its id.
 
 * Require Authentication: false
 * Request
@@ -353,42 +353,32 @@ Returns the details of a spot specified by its id.
 
     ```json
     {
-      "id": 1,
-      "ownerId": 1,
-      "address": "123 Disney Lane",
-      "city": "San Francisco",
-      "state": "California",
-      "country": "United States of America",
-      "lat": 37.7645358,
-      "lng": -122.4730327,
-      "name": "App Academy",
-      "description": "Place where web developers are created",
-      "price": 123,
-      "createdAt": "2021-11-19 20:39:36",
-      "updatedAt": "2021-11-19 20:39:36" ,
-      "numReviews": 5,
-      "avgStarRating": 4.5,
-      "SpotImages": [
-        {
-          "id": 1,
-          "url": "image url",
-          "preview": true
-        },
-        {
-          "id": 2,
-          "url": "image url",
-          "preview": false
-        }
-      ],
-      "Owner": {
+    "id": 4,
+    "name": "uuuuu",
+    "userId": 1,
+    "artist": "John Doe Band",
+    "type": "Concert",
+    "address": "123 Main St",
+    "city": "New York",
+    "time": "18:00",
+    "date": "2024-08-15T00:00:00.000Z",
+    "price": 30.99,
+    "country": "USA",
+    "img_url": "https://example.com/image.jpg",
+    "ticketavailability": true,
+    "createdAt": "2024-05-07T01:47:16.817Z",
+    "updatedAt": "2024-05-07T01:55:03.814Z",
+    "Tickets": [],
+    "Comments": [],
+    "User": {
         "id": 1,
-        "firstName": "John",
-        "lastName": "Smith"
-      }
+        "firstName": "Demo",
+        "lastName": "Lition"
     }
+}
     ```
 
-* Error response: Couldn't find a Spot with the specified id
+* Error response: Couldn't find a eventwith the specified id
   * Status Code: 404
   * Headers:
     * Content-Type: application/json
@@ -396,7 +386,7 @@ Returns the details of a spot specified by its id.
 
     ```json
     {
-      "message": "Spot couldn't be found"
+      "message": "Eventcouldn't be found"
     }
     ```
 
