@@ -238,16 +238,16 @@ user's information.
     }
     ```
 
-## SPOTS
+## EVENTS
 
-### Get all Spots
+### Get all Events
 
-Returns all the spots.
+Returns all the events.
 
 * Require Authentication: false
 * Request
-  * Method: ?
-  * URL: ?
+  * Method: GET
+  * URL: '/api/events
   * Body: none
 
 * Successful Response
@@ -257,27 +257,42 @@ Returns all the spots.
   * Body:
 
     ```json
+    [
     {
-      "Spots": [
-        {
-          "id": 1,
-          "ownerId": 1,
-          "address": "123 Disney Lane",
-          "city": "San Francisco",
-          "state": "California",
-          "country": "United States of America",
-          "lat": 37.7645358,
-          "lng": -122.4730327,
-          "name": "App Academy",
-          "description": "Place where web developers are created",
-          "price": 123,
-          "createdAt": "2021-11-19 20:39:36",
-          "updatedAt": "2021-11-19 20:39:36",
-          "avgRating": 4.5,
-          "previewImage": "image url"
-        }
-      ]
+        "id": 1,
+        "name": "Rock Concert",
+        "userId": 1,
+        "artist": "Foo Fighters",
+        "type": "Concert",
+        "address": "123 Main Street",
+        "city": "New York",
+        "time": "7:00 PM",
+        "date": "2024-05-15T00:00:00.000Z",
+        "price": 50,
+        "country": "USA",
+        "img_url": "https://plus.unsplash.com/premium_photo-1681503974123-6cada12d0414?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "ticketavailability": true,
+        "createdAt": "2024-05-07T00:34:25.243Z",
+        "updatedAt": "2024-05-07T00:34:25.243Z"
+    },
+    {
+        "id": 2,
+        "name": "Pop Concert",
+        "userId": 2,
+        "artist": "Taylor Swift",
+        "type": "Concert",
+        "address": "456 Broadway",
+        "city": "Los Angeles",
+        "time": "8:00 PM",
+        "date": "2024-06-20T00:00:00.000Z",
+        "price": 60,
+        "country": "USA",
+        "img_url": "https://images.unsplash.com/photo-1692796226663-dd49d738f43c?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cm9jayUyMGNvbmNlcnQlMjB0YXlsb3J8ZW58MHx8MHx8fDA%3D",
+        "ticketavailability": true,
+        "createdAt": "2024-05-07T00:34:25.243Z",
+        "updatedAt": "2024-05-07T00:34:25.243Z"
     }
+    ]
     ```
 
 ### Get all Spots owned by the Current User
