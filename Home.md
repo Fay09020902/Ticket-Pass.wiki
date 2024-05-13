@@ -351,7 +351,7 @@ Returns the details of a event specified by its id.
     * Content-Type: application/json
   * Body:
 
-    ```json
+```json
 {
   "id": 1,
   "name": "Madeleine Peyroux",
@@ -394,8 +394,50 @@ Returns the details of a event specified by its id.
     "firstName": "Demo",
     "lastName": "Lition"
   }
+}{
+  "id": 1,
+  "name": "Madeleine Peyroux",
+  "userId": 1,
+  "artist": "Foo Fighters",
+  "description": "Madeleine Peyroux formed in The Bronx in the mid '90s and are largely responsible for bringing bachata—traditional music from the Dominican Republic—to a wider audience with their unique fusion of New York-style bachata, hip hop, and merengue. The result, a multi-cultural musical hybrid, not only caught fire in the States and in Central and South America, but also gained favor among international audiences with hits like Los Infieles, Por Un Segundo, and Dile al Amor. Known as the Kings of Bachata, Aventura are engaging performers and a favorite among ticket buyers for their intimate live concerts. Their 2009 album The Last topped both the Latin and Tropical Albums charts and landed a whopping nine tracks on the singles charts. Whether they are playing a small venue or headlining Madison Square Garden, audiences can count on Aventura to deliver an emotional and hit-filled performance.",
+  "type": "Rock",
+  "address": "123 Main Street",
+  "city": "New York",
+  "time": "7:00 PM",
+  "date": "2024-05-15T00:00:00.000Z",
+  "price": 50,
+  "country": "USA",
+  "img_url": "https://plus.unsplash.com/premium_photo-1681503974123-6cada12d0414?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+  "ticketavailability": true,
+  "createdAt": "2024-05-13T21:58:05.589Z",
+  "updatedAt": "2024-05-13T21:58:05.589Z",
+  "Tickets": [
+    {
+      "id": 1,
+      "eventId": 1,
+      "userId": 1,
+      "quantity": 2,
+      "createdAt": "2024-05-13T21:58:05.611Z",
+      "updatedAt": "2024-05-13T21:58:05.611Z"
+    }
+  ],
+  "Comments": [
+    {
+      "id": 1,
+      "text": "Great event!",
+      "eventId": 1,
+      "userId": 1,
+      "createdAt": "2024-05-13T21:58:05.624Z",
+      "updatedAt": "2024-05-13T21:58:05.624Z"
+    }
+  ],
+  "User": {
+    "id": 1,
+    "firstName": "Demo",
+    "lastName": "Lition"
+  }
 }
-    ```
+```
 
 * Error response: Couldn't find a event with the specified id
   * Status Code: 404
