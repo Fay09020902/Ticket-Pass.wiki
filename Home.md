@@ -422,7 +422,7 @@ Creates and returns a new event.
   * Body:
 
     ```json
-   {
+    {
       "name": "Summer Music Festival",
       "artist": "John Doe Band",
       "type": "Concert",
@@ -434,7 +434,7 @@ Creates and returns a new event.
       "country": "USA",
       "img_url": "https://example.com/image.jpg",
       "ticketavailability": true
-  }
+    }
     ```
 
 * Successful Response
@@ -648,11 +648,9 @@ Deletes an existing spot.
     }
     ```
 
-## REVIEWS
+## Seats
 
-### Get all Reviews of the Current User
-
-Returns all the reviews written by the current user.
+### Get all Seats of the Current Event
 
 * Require Authentication: true
 * Request
@@ -667,46 +665,14 @@ Returns all the reviews written by the current user.
   * Body:
 
     ```json
-    {
-      "Reviews": [
-        {
-          "id": 1,
-          "userId": 1,
-          "spotId": 1,
-          "review": "This was an awesome spot!",
-          "stars": 5,
-          "createdAt": "2021-11-19 20:39:36",
-          "updatedAt": "2021-11-19 20:39:36" ,
-          "User": {
-            "id": 1,
-            "firstName": "John",
-            "lastName": "Smith"
-          },
-          "Spot": {
-            "id": 1,
-            "ownerId": 1,
-            "address": "123 Disney Lane",
-            "city": "San Francisco",
-            "state": "California",
-            "country": "United States of America",
-            "lat": 37.7645358,
-            "lng": -122.4730327,
-            "name": "App Academy",
-            "price": 123,
-            "previewImage": "image url"
-          },
-          "ReviewImages": [
-            {
-              "id": 1,
-              "url": "image url"
-            }
-          ]
-        }
-      ]
-    }
+    [{"id":1,"eventId":1,"row":1,"number":1,"status":true,"createdAt":"2024-05-14T18:29:52.000Z","updatedAt":"2024-05-14T18:29:52.000Z"}, 
+    {"id":2,"eventId":1,"row":1,"number":2,"status":true,"createdAt":"2024-05-14T18:29:52.000Z","updatedAt":"2024-05-14T18:29:52.000Z"}, 
+    {"id":3,"eventId":1,"row":1,"number":3,"status":true,"createdAt":"2024-05-14T18:29:52.000Z","updatedAt":"2024-05-14T18:29:52.000Z"}, 
+    {"id":4,"eventId":1,"row":1,"number":4,"status":true,"createdAt":"2024-05-14T18:29:52.000Z","updatedAt":"2024-05-14T18:29:52.000Z"}, 
+    {"id":5,"eventId":1,"row":1,"number":5,"status":true,"createdAt":"2024-05-14T18:29:52.000Z","updatedAt":"2024-05-14T18:29:52.000Z"}
     ```
 
-### Get all Reviews by a Spot's id
+### Get all seby a Spot's id
 
 Returns all the reviews that belong to a spot specified by id.
 
@@ -1043,9 +1009,9 @@ Return all the bookings that the current user has made.
     }
     ```
 
-### Get all Bookings for a Spot based on the Spot's id
+### Get all seats for a Event based on the Event's id
 
-Return all the bookings for a spot specified by id.
+Return all the seats for a event specified by id.
 
 * Require Authentication: true
 * Request
@@ -1474,3 +1440,5 @@ Return spots filtered by query parameters.
       }
     }
     ```
+
+
