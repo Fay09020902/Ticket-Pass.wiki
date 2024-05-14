@@ -665,11 +665,10 @@ Deletes an existing spot.
   * Body:
 
     ```json
-    [{"id":1,"eventId":1,"row":1,"number":1,"status":true,"createdAt":"2024-05-14T18:29:52.000Z","updatedAt":"2024-05-14T18:29:52.000Z"}, 
-    {"id":2,"eventId":1,"row":1,"number":2,"status":true,"createdAt":"2024-05-14T18:29:52.000Z","updatedAt":"2024-05-14T18:29:52.000Z"}, 
-    {"id":3,"eventId":1,"row":1,"number":3,"status":true,"createdAt":"2024-05-14T18:29:52.000Z","updatedAt":"2024-05-14T18:29:52.000Z"}, 
-    {"id":4,"eventId":1,"row":1,"number":4,"status":true,"createdAt":"2024-05-14T18:29:52.000Z","updatedAt":"2024-05-14T18:29:52.000Z"}, 
-    {"id":5,"eventId":1,"row":1,"number":5,"status":true,"createdAt":"2024-05-14T18:29:52.000Z","updatedAt":"2024-05-14T18:29:52.000Z"}
+    {
+     "1":{"id":1,"eventId":1,"row":1,"number":1,"status":true,"createdAt":"2024-05-14T18:29:52.000Z","updatedAt":"2024-05-14T18:29:52.000Z"},
+     "2":{"id":2,"eventId":1,"row":1,"number":2,"status":true,"createdAt":"2024-05-14T18:29:52.000Z","updatedAt":"2024-05-14T18:29:52.000Z"},
+    }
     ```
 
 ### Get all seby a Spot's id
